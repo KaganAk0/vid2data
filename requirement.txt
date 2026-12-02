@@ -1,1 +1,3 @@
-aiohttp
+# Python 3.9+ required
+# System dependencies (install via apt/pacman/brew): ffmpeg, openssl
+aiohttp>=3.9.0
