@@ -10,10 +10,10 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/github/stars/KaganAk71/vid2data?style=for-the-badge&color=ff0080" alt="GitHub Stars" />
-  <img src="https://img.shields.io/github/forks/KaganAk71/vid2data?style=for-the-badge&color=00eaff" alt="GitHub Forks" />
-  <img src="https://img.shields.io/github/issues/KaganAk71/vid2data?style=for-the-badge&color=ffe600" alt="GitHub Issues" />
-  <img src="https://img.shields.io/github/license/KaganAk71/vid2data?style=for-the-badge&color=7CFF00" alt="License" />
+  <img src="https://img.shields.io/github/stars/KaganAk0/vid2data?style=for-the-badge&color=ff0080" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/forks/KaganAk0/vid2data?style=for-the-badge&color=00eaff" alt="GitHub Forks" />
+  <img src="https://img.shields.io/github/issues/KaganAk0/vid2data?style=for-the-badge&color=ffe600" alt="GitHub Issues" />
+  <img src="https://img.shields.io/github/license/KaganAk0/vid2data?style=for-the-badge&color=7CFF00" alt="License" />
 </p>
 
 <p>
@@ -67,7 +67,7 @@
 ### Installation
 1. Clone the repository and enter the directory:
    ```bash
-   git clone https://github.com/KaganAk71/vid2data.git
+   git clone https://github.com/KaganAk0/vid2data.git
    cd vid2data
    ```
 2. Install the Python dependency:
@@ -134,7 +134,7 @@ Contributions are what make the open-source community such an amazing place to l
 ### Kurulum
 1. Repoyu klonlayın ve klasöre girin:
    ```bash
-   git clone https://github.com/KaganAk71/vid2data.git
+   git clone https://github.com/KaganAk0/vid2data.git
    cd vid2data
    ```
 2. Python bağımlılığını kurun:
@@ -180,11 +180,11 @@ Açık kaynak dünyasını yaşatan şey sizlerin katkılarıdır. İstediğiniz
 
 <h2 id="star-history">📈 Star History</h2>
 
-<a href="https://www.star-history.com/?repos=KaganAk71%2Fvid2data&type=date&legend=top-left">
+<a href="https://www.star-history.com/?repos=KaganAk0%2Fvid2data&type=date&legend=top-left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/image?repos=KaganAk71/vid2data&type=date&theme=dark&legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/image?repos=KaganAk71/vid2data&type=date&legend=top-left" />
-    <img alt="Star History Chart" src="https://api.star-history.com/image?repos=KaganAk71/vid2data&type=date&legend=top-left" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/image?repos=KaganAk0/vid2data&type=date&theme=dark&legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/image?repos=KaganAk0/vid2data&type=date&legend=top-left" />
+    <img alt="Star History Chart" src="https://api.star-history.com/image?repos=KaganAk0/vid2data&type=date&legend=top-left" />
   </picture>
 </a>
 
@@ -196,7 +196,7 @@ Eğer bu projeyi beğendiyseniz sağ üstten `☆ Star` vererek destek olabilirs
 If you like this project, please consider giving it a `☆ Star` on GitHub to show your support!
 
 <p>
-  <a href="https://github.com/KaganAk71/vid2data/stargazers">
-    <img src="https://img.shields.io/github/stars/KaganAk71/vid2data?style=social" alt="Star on GitHub" />
+  <a href="https://github.com/KaganAk0/vid2data/stargazers">
+    <img src="https://img.shields.io/github/stars/KaganAk0/vid2data?style=social" alt="Star on GitHub" />
   </a>
 </p>
